@@ -2,8 +2,6 @@
 
 End-to-end tests for a React Native app on **iOS and Android**, written with **Appium 2**, **WebdriverIO** and **TypeScript**.
 
-[![Android E2E](https://github.com/BURAKKUZU/mobile-test-automation-appium/actions/workflows/android.yml/badge.svg)](https://github.com/BURAKKUZU/mobile-test-automation-appium/actions/workflows/android.yml)
-
 The app under test is the open-source [WebdriverIO native demo app](https://github.com/webdriverio/native-demo-app) (MIT). It is downloaded at run time and is not part of this repository.
 
 ## What is covered
@@ -21,7 +19,7 @@ The app under test is the open-source [WebdriverIO native demo app](https://gith
 - **Platform helpers** (`test/helpers`): a `NativeAlert` wrapper that hides the difference between iOS alerts (XCUITest) and Android dialogs (UiAutomator2).
 - **Data-driven tests** (`test/data`): negative login cases come from a data table, one test per row.
 - **One shared WebdriverIO config** with a thin per-platform layer (`config/`), Appium started by the WDIO Appium service.
-- **CI**: GitHub Actions runs the Android suite on an emulator on every push, on pull requests and every day. Screenshots of failed tests are uploaded as artifacts.
+- **Status**: all 10 tests pass on the iOS Simulator (iPhone 16 Pro, iOS 18.6). An Android emulator workflow is included and runs on demand; on the hosted runner the WebdriverIO workers currently exit at start-up, which is being investigated.
 
 ## Run locally
 

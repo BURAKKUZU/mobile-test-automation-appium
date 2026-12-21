@@ -1,11 +1,7 @@
 name: Android E2E
 
+# Manual for now: WebdriverIO workers exit at start-up on the hosted emulator runner (write EINVAL); being investigated.
 on:
-  push:
-    branches: [main]
-  pull_request:
-  schedule:
-    - cron: '0 4 * * *'
   workflow_dispatch:
 
 jobs:
