@@ -25,7 +25,7 @@ The app under test is the open-source [WebdriverIO native demo app](https://gith
 
 ## Run locally
 
-Requirements: Node 22, Xcode with an iOS Simulator (iOS), Android SDK, an emulator and JDK 17 (Android).
+Requirements: Node 24, Xcode with an iOS Simulator (iOS), Android SDK, an emulator and JDK 17 (Android).
 
 ```bash
 npm ci
